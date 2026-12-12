@@ -1,0 +1,639 @@
+{
+ "main": [
+  {
+   "corpus": "libri",
+   "map": "lee12",
+   "unigram": 28.33,
+   "noctx": 4.89,
+   "noctx_ci": [
+    4.07,
+    5.86
+   ],
+   "sentence_exact": 60.7,
+   "same_sound": 0.48,
+   "lookalike_only": 4.41,
+   "search_miss": 1.0,
+   "ctx": 3.74,
+   "noctx_same": 4.89,
+   "ctx_ci": [
+    2.99,
+    4.55
+   ],
+   "ctx_sentence_exact": 67.3,
+   "ctx_n": 300,
+   "ctx_relative_drop": 24.0
+  },
+  {
+   "corpus": "oasst",
+   "map": "lee12",
+   "unigram": 25.7,
+   "noctx": 2.94,
+   "noctx_ci": [
+    2.22,
+    3.84
+   ],
+   "sentence_exact": 76.3,
+   "same_sound": 0.48,
+   "lookalike_only": 2.46,
+   "search_miss": 1.3,
+   "ctx": 1.89,
+   "noctx_same": 2.96,
+   "ctx_ci": [
+    1.3,
+    2.51
+   ],
+   "ctx_sentence_exact": 83.2,
+   "ctx_n": 298,
+   "ctx_relative_drop": 36.0
+  },
+  {
+   "corpus": "pi",
+   "map": "lee12",
+   "unigram": 33.0,
+   "noctx": 10.03,
+   "noctx_ci": [
+    8.56,
+    11.56
+   ],
+   "sentence_exact": 46.0,
+   "same_sound": 1.49,
+   "lookalike_only": 8.54,
+   "search_miss": 1.3,
+   "ctx": 7.5,
+   "noctx_same": 9.8,
+   "ctx_ci": [
+    6.2,
+    8.93
+   ],
+   "ctx_sentence_exact": 55.3,
+   "ctx_n": 246,
+   "ctx_relative_drop": 23.0
+  },
+  {
+   "corpus": "libri",
+   "map": "lee13",
+   "unigram": 24.13,
+   "noctx": 4.41,
+   "noctx_ci": [
+    3.65,
+    5.22
+   ],
+   "sentence_exact": 61.7,
+   "same_sound": 0.48,
+   "lookalike_only": 3.93,
+   "search_miss": 1.0,
+   "ctx": 3.43,
+   "noctx_same": 4.41,
+   "ctx_ci": [
+    2.71,
+    4.21
+   ],
+   "ctx_sentence_exact": 68.7,
+   "ctx_n": 300,
+   "ctx_relative_drop": 22.0
+  },
+  {
+   "corpus": "oasst",
+   "map": "lee13",
+   "unigram": 21.49,
+   "noctx": 2.59,
+   "noctx_ci": [
+    1.93,
+    3.43
+   ],
+   "sentence_exact": 79.3,
+   "same_sound": 0.48,
+   "lookalike_only": 2.11,
+   "search_miss": 0.7,
+   "ctx": 1.53,
+   "noctx_same": 2.6,
+   "ctx_ci": [
+    1.05,
+    2.02
+   ],
+   "ctx_sentence_exact": 85.2,
+   "ctx_n": 298,
+   "ctx_relative_drop": 41.0
+  },
+  {
+   "corpus": "pi",
+   "map": "lee13",
+   "unigram": 29.13,
+   "noctx": 9.52,
+   "noctx_ci": [
+    8.13,
+    10.96
+   ],
+   "sentence_exact": 48.3,
+   "same_sound": 1.66,
+   "lookalike_only": 7.86,
+   "search_miss": 1.7,
+   "ctx": 7.05,
+   "noctx_same": 9.28,
+   "ctx_ci": [
+    5.81,
+    8.49
+   ],
+   "ctx_sentence_exact": 57.7,
+   "ctx_n": 246,
+   "ctx_relative_drop": 24.0
+  }
+ ],
+ "ask": [
+  {
+   "lm": "claude-sonnet-5-5",
+   "wer": 14.0,
+   "ci": [
+    12.04,
+    16.27
+   ],
+   "answered": 12.75,
+   "refused": 3,
+   "cost": 2.4759,
+   "n": 300
+  },
+  {
+   "lm": "claude-haiku-5-5",
+   "wer": 24.23,
+   "ci": [
+    20.41,
+    28.31
+   ],
+   "answered": 16.67,
+   "refused": 19,
+   "cost": 0.1864,
+   "n": 300
+  }
+ ],
+ "bridge": [
+  {
+   "guesser": "Qwen 0.5B, scoring",
+   "oasst": 2.31,
+   "pi": 7.24
+  },
+  {
+   "guesser": "Qwen 3B, scoring",
+   "oasst": 2.46,
+   "pi": 4.66
+  },
+  {
+   "guesser": "Qwen 3B chat, asked freely",
+   "oasst": 79.09,
+   "pi": 80.37
+  },
+  {
+   "guesser": "Qwen 3B chat, asked, limited to lists",
+   "oasst": 31.82,
+   "pi": 37.19
+  },
+  {
+   "guesser": "Qwen 7B chat, asked freely",
+   "oasst": 44.81,
+   "pi": 50.75
+  },
+  {
+   "guesser": "Qwen 7B chat, asked, limited to lists",
+   "oasst": 27.67,
+   "pi": 36.11
+  },
+  {
+   "guesser": "Claude Haiku 5.5, asked, limited to lists",
+   "oasst": null,
+   "pi": 20.88
+  },
+  {
+   "guesser": "Claude Sonnet 5.5, asked, limited to lists",
+   "oasst": null,
+   "pi": 11.06
+  }
+ ],
+ "maps": [
+  {
+   "corpus": "libri",
+   "lm": "unigram",
+   "map": "phoneme39",
+   "classes": 39,
+   "wer": 3.04
+  },
+  {
+   "corpus": "libri",
+   "lm": "unigram",
+   "map": "fine22",
+   "classes": 22,
+   "wer": 14.33
+  },
+  {
+   "corpus": "libri",
+   "lm": "unigram",
+   "map": "lee13",
+   "classes": 13,
+   "wer": 25.14
+  },
+  {
+   "corpus": "libri",
+   "lm": "unigram",
+   "map": "lee12",
+   "classes": 12,
+   "wer": 29.08
+  },
+  {
+   "corpus": "libri",
+   "lm": "unigram",
+   "map": "jeffers12",
+   "classes": 12,
+   "wer": 32.54
+  },
+  {
+   "corpus": "libri",
+   "lm": "unigram",
+   "map": "jeffers11",
+   "classes": 11,
+   "wer": 33.73
+  },
+  {
+   "corpus": "libri",
+   "lm": "unigram",
+   "map": "coarse8",
+   "classes": 8,
+   "wer": 50.71
+  },
+  {
+   "corpus": "libri",
+   "lm": "Qwen2.5-0.5B-4bit",
+   "map": "phoneme39",
+   "classes": 39,
+   "wer": 0.62
+  },
+  {
+   "corpus": "libri",
+   "lm": "Qwen2.5-0.5B-4bit",
+   "map": "fine22",
+   "classes": 22,
+   "wer": 1.66
+  },
+  {
+   "corpus": "libri",
+   "lm": "Qwen2.5-0.5B-4bit",
+   "map": "lee13",
+   "classes": 13,
+   "wer": 4.22
+  },
+  {
+   "corpus": "libri",
+   "lm": "Qwen2.5-0.5B-4bit",
+   "map": "lee12",
+   "classes": 12,
+   "wer": 4.89
+  },
+  {
+   "corpus": "libri",
+   "lm": "Qwen2.5-0.5B-4bit",
+   "map": "jeffers12",
+   "classes": 12,
+   "wer": 6.83
+  },
+  {
+   "corpus": "libri",
+   "lm": "Qwen2.5-0.5B-4bit",
+   "map": "jeffers11",
+   "classes": 11,
+   "wer": 7.4
+  },
+  {
+   "corpus": "libri",
+   "lm": "Qwen2.5-0.5B-4bit",
+   "map": "coarse8",
+   "classes": 8,
+   "wer": 20.87
+  },
+  {
+   "corpus": "oasst",
+   "lm": "unigram",
+   "map": "phoneme39",
+   "classes": 39,
+   "wer": 3.12
+  },
+  {
+   "corpus": "oasst",
+   "lm": "unigram",
+   "map": "fine22",
+   "classes": 22,
+   "wer": 15.15
+  },
+  {
+   "corpus": "oasst",
+   "lm": "unigram",
+   "map": "lee13",
+   "classes": 13,
+   "wer": 21.98
+  },
+  {
+   "corpus": "oasst",
+   "lm": "unigram",
+   "map": "lee12",
+   "classes": 12,
+   "wer": 25.84
+  },
+  {
+   "corpus": "oasst",
+   "lm": "unigram",
+   "map": "jeffers12",
+   "classes": 12,
+   "wer": 28.66
+  },
+  {
+   "corpus": "oasst",
+   "lm": "unigram",
+   "map": "jeffers11",
+   "classes": 11,
+   "wer": 29.95
+  },
+  {
+   "corpus": "oasst",
+   "lm": "unigram",
+   "map": "coarse8",
+   "classes": 8,
+   "wer": 50.59
+  },
+  {
+   "corpus": "oasst",
+   "lm": "Qwen2.5-0.5B-4bit",
+   "map": "phoneme39",
+   "classes": 39,
+   "wer": 0.5
+  },
+  {
+   "corpus": "oasst",
+   "lm": "Qwen2.5-0.5B-4bit",
+   "map": "fine22",
+   "classes": 22,
+   "wer": 1.39
+  },
+  {
+   "corpus": "oasst",
+   "lm": "Qwen2.5-0.5B-4bit",
+   "map": "lee13",
+   "classes": 13,
+   "wer": 2.08
+  },
+  {
+   "corpus": "oasst",
+   "lm": "Qwen2.5-0.5B-4bit",
+   "map": "lee12",
+   "classes": 12,
+   "wer": 2.48
+  },
+  {
+   "corpus": "oasst",
+   "lm": "Qwen2.5-0.5B-4bit",
+   "map": "jeffers12",
+   "classes": 12,
+   "wer": 4.11
+  },
+  {
+   "corpus": "oasst",
+   "lm": "Qwen2.5-0.5B-4bit",
+   "map": "jeffers11",
+   "classes": 11,
+   "wer": 4.21
+  },
+  {
+   "corpus": "oasst",
+   "lm": "Qwen2.5-0.5B-4bit",
+   "map": "coarse8",
+   "classes": 8,
+   "wer": 11.24
+  },
+  {
+   "corpus": "pi",
+   "lm": "unigram",
+   "map": "phoneme39",
+   "classes": 39,
+   "wer": 2.98
+  },
+  {
+   "corpus": "pi",
+   "lm": "unigram",
+   "map": "fine22",
+   "classes": 22,
+   "wer": 19.34
+  },
+  {
+   "corpus": "pi",
+   "lm": "unigram",
+   "map": "lee13",
+   "classes": 13,
+   "wer": 28.39
+  },
+  {
+   "corpus": "pi",
+   "lm": "unigram",
+   "map": "lee12",
+   "classes": 12,
+   "wer": 32.32
+  },
+  {
+   "corpus": "pi",
+   "lm": "unigram",
+   "map": "jeffers12",
+   "classes": 12,
+   "wer": 38.45
+  },
+  {
+   "corpus": "pi",
+   "lm": "unigram",
+   "map": "jeffers11",
+   "classes": 11,
+   "wer": 39.18
+  },
+  {
+   "corpus": "pi",
+   "lm": "unigram",
+   "map": "coarse8",
+   "classes": 8,
+   "wer": 57.79
+  },
+  {
+   "corpus": "pi",
+   "lm": "Qwen2.5-0.5B-4bit",
+   "map": "phoneme39",
+   "classes": 39,
+   "wer": 1.74
+  },
+  {
+   "corpus": "pi",
+   "lm": "Qwen2.5-0.5B-4bit",
+   "map": "fine22",
+   "classes": 22,
+   "wer": 5.17
+  },
+  {
+   "corpus": "pi",
+   "lm": "Qwen2.5-0.5B-4bit",
+   "map": "lee13",
+   "classes": 13,
+   "wer": 7.87
+  },
+  {
+   "corpus": "pi",
+   "lm": "Qwen2.5-0.5B-4bit",
+   "map": "lee12",
+   "classes": 12,
+   "wer": 8.38
+  },
+  {
+   "corpus": "pi",
+   "lm": "Qwen2.5-0.5B-4bit",
+   "map": "jeffers12",
+   "classes": 12,
+   "wer": 12.48
+  },
+  {
+   "corpus": "pi",
+   "lm": "Qwen2.5-0.5B-4bit",
+   "map": "jeffers11",
+   "classes": 11,
+   "wer": 12.59
+  },
+  {
+   "corpus": "pi",
+   "lm": "Qwen2.5-0.5B-4bit",
+   "map": "coarse8",
+   "classes": 8,
+   "wer": 25.46
+  }
+ ],
+ "cats": [
+  {
+   "corpus": "libri",
+   "word": [
+    4.9,
+    4169
+   ]
+  },
+  {
+   "corpus": "oasst",
+   "word": [
+    2.2,
+    3798
+   ],
+   "acronym": [
+    47.9,
+    48
+   ],
+   "ident": [
+    36.4,
+    22
+   ],
+   "number": [
+    4.1,
+    73
+   ]
+  },
+  {
+   "corpus": "pi",
+   "word": [
+    6.5,
+    3008
+   ],
+   "ident": [
+    16.2,
+    296
+   ],
+   "acronym": [
+    53.8,
+    182
+   ],
+   "number": [
+    23.8,
+    63
+   ]
+  }
+ ],
+ "noise": [
+  {
+   "corpus": "oasst",
+   "noise": 0,
+   "no_ai": 26.36,
+   "noctx": 2.31,
+   "ctx": 1.64,
+   "changed": 0.0,
+   "in_list": 100.0
+  },
+  {
+   "corpus": "oasst",
+   "noise": 0.05,
+   "no_ai": 32.9,
+   "noctx": 6.53,
+   "ctx": 4.21,
+   "changed": 18.2,
+   "in_list": 99.2
+  },
+  {
+   "corpus": "oasst",
+   "noise": 0.1,
+   "no_ai": 37.51,
+   "noctx": 10.45,
+   "ctx": 7.1,
+   "changed": 30.1,
+   "in_list": 98.2
+  },
+  {
+   "corpus": "oasst",
+   "noise": 0.2,
+   "no_ai": 47.35,
+   "noctx": 18.14,
+   "ctx": 14.35,
+   "changed": 51.7,
+   "in_list": 95.5
+  },
+  {
+   "corpus": "pi",
+   "noise": 0,
+   "no_ai": 32.2,
+   "noctx": 7.24,
+   "ctx": 5.87,
+   "changed": 0.0,
+   "in_list": 100.0
+  },
+  {
+   "corpus": "pi",
+   "noise": 0.05,
+   "no_ai": 38.1,
+   "noctx": 13.06,
+   "ctx": 10.25,
+   "changed": 15.9,
+   "in_list": 99.2
+  },
+  {
+   "corpus": "pi",
+   "noise": 0.1,
+   "no_ai": 43.93,
+   "noctx": 17.89,
+   "ctx": 16.5,
+   "changed": 28.0,
+   "in_list": 97.9
+  },
+  {
+   "corpus": "pi",
+   "noise": 0.2,
+   "no_ai": 55.49,
+   "noctx": 32.03,
+   "ctx": 29.36,
+   "changed": 51.2,
+   "in_list": 92.8
+  }
+ ],
+ "lexicon": [
+  {
+   "corpus": "oasst",
+   "open": 2.48,
+   "general": 2.82
+  },
+  {
+   "corpus": "pi",
+   "open": 8.38,
+   "general": 11.02
+  }
+ ]
+}

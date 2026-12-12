@@ -1,0 +1,12 @@
+# secrets and local environment
+.env
+.venv/
+__pycache__/
+.DS_Store
+
+# downloaded source files (rebuild with fetch_data.py)
+data/raw/
+
+# the coding prompts are not redistributed: no test set and no outputs that contain their text
+data/corpora/pi.jsonl
+results/**/pi_*

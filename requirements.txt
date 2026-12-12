@@ -1,0 +1,11 @@
+# Versions used for the paper (Python 3.15, macOS on Apple silicon; MLX needs Apple silicon).
+mlx==0.32.5
+mlx-lm==0.32.2
+numpy==2.5.5
+wordfreq==3.1.1
+g2p-en==2.1.0
+num2words==0.5.14
+nltk==3.10.4
+matplotlib==3.11.2
+# only for decode_claude.py (hosted models)
+anthropic==2.18.0
